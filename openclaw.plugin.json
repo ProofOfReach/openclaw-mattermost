@@ -1,0 +1,12 @@
+{
+  "id": "mattermost",
+  "name": "Mattermost",
+  "version": "1.0.0",
+  "channels": ["mattermost"],
+  "description": "Mattermost team messaging integration",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
